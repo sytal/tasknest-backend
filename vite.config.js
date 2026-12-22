@@ -17,8 +17,10 @@ export default defineConfig({
         tailwindcss(),
     ],
     server: {
+        port: 5110,
+        strictPort: true,
         watch: {
-            ignored: ['**/storage/framework/views/**'],
+            ignored: ['**/vendor/**', '**/node_modules/**', '**/storage/**'],
         },
     },
 });
